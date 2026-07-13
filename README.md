@@ -28,7 +28,7 @@ Refresh my knowledge on
 - Poetry for Python dependency management
 - LangGraph for LLM orchestration framework
 - FastAPI for backend
-- Postgres for database
+- Postgres for database via Supabase
 - NextJS for frontend
 - AWS for deployment
 
@@ -98,7 +98,8 @@ Demonstrate an end-to-end, single-user research workflow for one US-listed compa
 - Recent news that have material impact on stock valuation on the stock's investor relations, as well as web research.
 - Evidence-backed strengths, risks, open questions, and bull/base/bear scenarios.
 - Create DCF model for bull/base/bear scenarios in a single Microsoft Excel file.
-- Price graph to optimize execution price by generating trade execution strategy including order type, price point, and quantity.
+- Price graph with news items labelled for past 1 year.
+  - Low frequency will do.
 
 ## Agent workflow
 
